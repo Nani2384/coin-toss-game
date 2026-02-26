@@ -1,0 +1,56 @@
+.bg-container {
+  min-height: 100vh;
+  background: linear-gradient(90deg, #e2a139, #f9d423);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Roboto;
+}
+
+.card {
+  background-color: #ffffff;
+  width: 350px;
+  padding: 30px 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.title {
+  color: #a35200;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #a35200;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.coin-img {
+  width: 150px;
+  margin-bottom: 20px;
+}
+
+.toss-btn {
+  background-color: #f9d423;
+  color: #a35200;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.count-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  padding: 0 10px;
+  color: #475569;
+  font-weight: 500;
+}
+
+.button-container{
+  display: flex;
+  justify-content: center;
+}
